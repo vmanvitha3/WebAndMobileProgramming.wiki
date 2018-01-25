@@ -2,6 +2,7 @@ IN CLASS EXERCISE:
 1. Rock-Paper-Scissors(https://en.wikipedia.org/wiki/Rock%E2%80%93paper%E2%80%93scissors)
 Build the game of rock paper scissors using JavaScript. 
 
+[[https://github.com/vmanvitha3/WebAndMobileProgramming/blob/b5a48de4bb9c900969fdc26db4ab11bc0db2a58e/InClass2/Documentation/RockPaperScissors_Screenshots/2.JPG]]
 
 2.RWD Task 
 Create a page which looks similar to this mockup. Download the starter code from here. Follow the TODO instructions in the input file. Make the page responsive and check its responsiveness as the screen size decreases.
