@@ -26,7 +26,7 @@
 
 * Here is the screenshot where we used tables to display results in tabular form and used CSS to style it
 
-<img src="https://github.com/vmanvitha3/WebAndMobileProgramming/blob/master/InClass5/Documentation/htmlpage.JPG">
+<img src="https://github.com/vmanvitha3/WebAndMobileProgramming/blob/master/InClass5/Documentation/html.JPG">
 
 **## Output Screenshots:**
 
